@@ -1,5 +1,5 @@
 streamlit>=1.40
-tensorflow-cpu==2.19.0  # AJUSTAR à versão do Colab (tf.__version__)
+tensorflow-cpu==2.21.0  # AJUSTAR à versão do Colab (tf.__version__)
 numpy
 pandas
 pillow
