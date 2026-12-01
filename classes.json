@@ -1,0 +1,22 @@
+{
+  "classes": [
+    "1cent",
+    "2cents",
+    "5cents",
+    "10cents",
+    "20cents",
+    "50cents",
+    "1euro",
+    "2euro"
+  ],
+  "class_to_index": {
+    "1cent": 0,
+    "2cents": 1,
+    "5cents": 2,
+    "10cents": 3,
+    "20cents": 4,
+    "50cents": 5,
+    "1euro": 6,
+    "2euro": 7
+  }
+}

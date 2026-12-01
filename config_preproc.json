@@ -1,0 +1,10 @@
+{
+  "img_size": 224,
+  "color": "RGB",
+  "input_range": "0-255 (float32)",
+  "resize": "tf.image.resize(method='bilinear', antialias=False) para (img_size, img_size), SEM manter proporção",
+  "normalizacao": "já incluída no modelo (camada Rescaling + base); NÃO normalizar fora do modelo",
+  "backbone": "efficientnetb0",
+  "saida": "softmax sobre as classes de classes.json, pela mesma ordem",
+  "aviso_confianca": "sugestão: avisar o utilizador se a probabilidade máxima < 0.5"
+}
